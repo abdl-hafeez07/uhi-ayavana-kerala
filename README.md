@@ -51,7 +51,7 @@ UHI Index Computation
 - UHI = LST(pixel) − Mean(LST_Panchayath)
 - Highlights relative heat anomalies
          ↓
-Heat Zone Segmentation
+UHI Segmentation Zone
 - Cool: UHI < −1°C
 - Neutral: −1°C to +1°C  
 - Hot: UHI > +1°C
@@ -125,9 +125,9 @@ This approach can be **replicated across all 941 Panchayaths in Kerala** with mi
 |--------|-------------|--------|
 | **LST Map** | Absolute surface temperature | GeoTIFF, PNG |
 | **UHI Index Map** | Relative heat deviation | GeoTIFF, PNG |
-| **Heat Zone Map** | Cool / Neutral / Hot segmentation | GeoTIFF, PNG |
+| **UHI Segmentation Zone** | Relative heat-based classification (Cool / Neutral / Hot) | GeoTIFF, PNG |
 | **NDVI Map** | Vegetation density | GeoTIFF, PNG |
-| **Statistics Report** | Mean NDVI by zone, temperature ranges | CSV, PDF |
+| **Statistics Report** | Mean NDVI by zone, temperature ranges | PDF |
 
 All outputs are **GIS-compatible** and **queryable** (click any pixel to see exact values).
 
@@ -322,14 +322,14 @@ Rule-based segmentation is **standard practice** in environmental planning and c
 ## 📁 Repository Structure
 ```
 ├── gee/
-│   └── uhi_analysis.js          # Complete analysis code
+│   └── uhi_analysis.js                      # Complete analysis code
 ├── outputs/
-│   ├── lst_map.png              # Land Surface Temperature
-│   ├── uhi_index.png            # UHI Index (relative heat)
-│   ├── heat_zones.png           # Cool/Neutral/Hot segmentation
-│   └── ndvi_map.png             # Vegetation density
+│   ├── lst_map.png                          # Land Surface Temperature
+│   ├── uhi_index.png                        # UHI Index (relative heat)
+│   ├── uhi_segmentation_zones.png           # Relative heat anomaly
+│   └── ndvi_map.png                         # Vegetation density
 ├── data/
-│   └── ayavana_boundary.geojson # Study area boundary
+│   └── ayavana_boundary.geojson             # Study area boundary
 └── README.md
 ```
 
